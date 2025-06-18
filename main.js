@@ -15,7 +15,7 @@
 
     const imageHTML = `<img src="https://page-images.websim.com/A_beautiful_fantasy_castle_under_a_starry_night_sky__anime_art_style__game_title_screen_7617edbf1d0d48.jpg" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover;" alt="Title Screen" />`;
     
-    const textHTML = `<div style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); color: #ffffff; font-size: 72px; font-family: 'Bungee', sans-serif; text-shadow: 2px 2px 8px rgba(0,0,0,0.8); text-align: center; white-space: pre-wrap; width: 90%; line-height: 1.2;">Apple Catcher</div>`;
+    const textHTML = `<div style="position: absolute; top: 46%; left: 57%; transform: translate(-50%, -50%); color: #9fc889; font-size: 51px; font-family: 'MedievalSharp', sans-serif; text-shadow: 2px 2px 8px rgba(0,0,0,0.8); text-align: center; white-space: pre-wrap; width: 90%; line-height: 1.2;">Apple CATCHA</div>`;
 
     overlay.innerHTML = imageHTML + textHTML;
   }
